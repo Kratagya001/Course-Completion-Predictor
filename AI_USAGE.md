@@ -6,7 +6,7 @@
 
 |Tool|What I used it for|
 |-|-|
-|ChatGPT / Codex|Assignment planning, understanding the data, debugging the earlier audit, writing and testing the consolidated notebook, generating predictions and drafting documentation.|
+|ChatGPT / Claude|Assignment planning, understanding the data, debugging the earlier audit, writing and testing the consolidated notebook, generating predictions and drafting documentation.|
 
 
 
