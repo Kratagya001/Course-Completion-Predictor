@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Keep your notebooks and your cleaned data committed -- we want to see them.
+# Only ignore genuinely large or regenerable artefacts here, e.g.:
+# *.pkl
+# *.joblib
